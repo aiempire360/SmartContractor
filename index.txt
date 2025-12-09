@@ -1,0 +1,19 @@
+service-portal/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── layout/
+│   │   ├── forms/
+│   │   ├── ui/
+│   │   └── dashboard/
+│   ├── pages/
+│   │   ├── user/
+│   │   ├── mechanic/
+│   │   └── admin/
+│   ├── services/
+│   ├── types/
+│   ├── utils/
+│   ├── App.tsx
+│   ├── index.tsx
+│   └── styles/
+└── package.json
